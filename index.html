@@ -36,7 +36,6 @@ nav .links a:hover{color:var(--snow)}
 .hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.01em}
 .hero p.lead{font-size:20px;color:var(--mist);max-width:30em;margin:20px 0 28px}
 .cta{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:var(--fire);color:#1b0d07;border-radius:999px;font-weight:700;text-decoration:none}
-.hero small{display:block;margin-top:22px;color:var(--mist);font-size:14px;max-width:34em}
 .hero svg{width:100%;height:auto;display:block}
 @keyframes glow{50%{opacity:.55}}
 .flame{animation:glow 3s ease-in-out infinite}
@@ -47,7 +46,6 @@ nav .links a:hover{color:var(--snow)}
 <h1>Frag<br>Nietzsche.</h1>
 <p class="lead">„Ich suche Gott!“ rief der tolle Mensch mit seiner Laterne. Heute stellt ihr die Fragen – und der Philosoph aus dem 19. Jahrhundert antwortet.</p>
 <a class="cta" href="#fragen">Zur ersten Frage</a>
-<small>Rollenspiel aus dem Religionsunterricht, Q2. Nietzsches Antworten sind von uns frei formuliert. Echte Zitate stehen in Anführungszeichen mit Quellenangabe.</small>
 </div>
 <svg viewBox="0 0 640 480" role="img" aria-label="Nachtlandschaft: Berge über einem See bei Sils-Maria, im Vordergrund eine leuchtende Laterne">
 <defs>
@@ -119,8 +117,9 @@ nav .links a:hover{color:var(--snow)}
 </div>
 <div class="own">
 <h3 style="font-size:26px;margin-bottom:6px">Eigene Frage an den Nietzsche im Raum</h3>
-<p style="color:var(--mist);margin:0 0 14px">Fragen aus der Klasse hier notieren. Unser Nietzsche beantwortet sie live in seiner Rolle.</p>
-<form id="ownForm"><input id="ownInput" placeholder="z. B. Was gibt deinem Leben Sinn?" aria-label="Eigene Frage"><button type="submit">Notieren</button></form>
+<p style="color:var(--mist);margin:0 0 14px">Stell deine eigene Frage. Alle, die diese Seite offen haben, sehen sie sofort. Unser Nietzsche beantwortet sie live in seiner Rolle. Bitte keine Namen eintragen.</p>
+<form id="ownForm"><input id="ownInput" placeholder="z. B. Was gibt deinem Leben Sinn?" aria-label="Eigene Frage" maxlength="160" autocomplete="off"><button type="submit">Frage stellen</button></form>
+<p id="ownMsg" role="status"></p>
 <ul id="ownList"></ul>
 </div>
 </div></section>
@@ -136,7 +135,13 @@ nav .links a:hover{color:var(--snow)}
 .bar i{position:absolute;inset:0 auto 0 0;background:var(--lake);border-radius:10px;transition:width .4s}
 .bar b{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#fff;mix-blend-mode:difference;font-size:18px}
 .ctl{display:flex;gap:8px}
-.ctl button{width:46px;height:46px;border-radius:10px;border:2px solid #0b2a33;background:transparent;color:#0b2a33;font-size:22px;font-weight:700}
+.ctl button{min-width:118px;height:46px;padding:0 14px;border-radius:10px;border:2px solid #0b2a33;background:transparent;color:#0b2a33;font-size:17px;font-weight:700}
+.own li.ok span{color:var(--mist)}
+.own li em{color:var(--mist);font-size:14px}
+.own li.none{background:transparent;color:var(--mist);padding:4px 0}
+.own li span{overflow-wrap:anywhere}
+#ownMsg{margin:10px 0 0;color:var(--mist);min-height:1.6em;font-size:15px}
+.vfoot button[hidden]{display:none}
 .ctl button.plus{background:#0b2a33;color:var(--snow)}
 .vfoot{display:flex;gap:16px;align-items:center;margin-top:20px;flex-wrap:wrap;color:#3d5a60;font-size:15px}
 .vfoot button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #0b2a33;background:transparent;color:#0b2a33;font-weight:700}
@@ -144,9 +149,9 @@ nav .links a:hover{color:var(--snow)}
 </style>
 <section class="sec vote" id="abstimmung"><div class="wrap">
 <h2>Braucht Moral einen Gott?</h2>
-<p class="intro">Abstimmung per Handzeichen: Wir zählen die Hände und tragen sie hier ein. Danach begründen zwei, drei von euch ihre Meinung.</p>
+<p class="intro">Stimmt auf eurem Handy ab. Das Ergebnis sehen alle live, und ihr könnt eure Wahl noch ändern. Danach begründen zwei, drei von euch ihre Meinung.</p>
 <div class="opts" id="opts"></div>
-<div class="vfoot"><span id="vtotal">0 Stimmen</span><button id="vreset" type="button">Zurücksetzen</button><span>Die Zahlen bleiben nur auf diesem Gerät.</span></div>
+<div class="vfoot"><span id="vtotal">0 Stimmen</span><button id="vreset" type="button">Zurücksetzen</button><span id="vinfo" role="status"></span></div>
 </div></section>
 
 <style>
@@ -184,7 +189,7 @@ footer ul{margin:0;padding-left:18px}
 <li>Küng, H.: Existiert Gott? München 1978</li>
 <li>Die Bibel, Einheitsübersetzung 2016: Gen 1,27; Gen 1,31; Mk 15,34; Joh 10,10; 1 Kor 13</li>
 <li>Schulbuch, Kapitel „Gibt es Gott überhaupt? Religionskritik“, S. 64 ff.</li></ul></div>
-<div><h3>Rollenspiel</h3><p style="margin:0">Schulprojekt<br>Religion Q2</p></div>
+<div><h3>Rollenspiel</h3><p style="margin:0">Schulprojekt, Religion Q2<br>Nietzsches Antworten sind frei formuliert. Echte Zitate sind mit Quelle markiert.</p></div>
 <div class="ki"><b>KI-Kennzeichnung:</b> Design, Programmierung und Textentwürfe dieser Website wurden mit KI (Claude, Anthropic) erstellt. Wir haben alle Inhalte mit den Quellen geprüft und überarbeitet.</div>
 </div></footer>
 
@@ -224,17 +229,67 @@ function show(i){
 }
 qs.addEventListener('click',e=>{const b=e.target.closest('.q');if(b)show(+b.dataset.i)});
 
-const own=[],ol=document.getElementById('ownList'),oi=document.getElementById('ownInput');
-const drawOwn=()=>{ol.innerHTML=own.map((t,i)=>`<li><span>${esc(t)}</span><button type="button" data-k="${i}">Beantwortet ✓</button></li>`).join('')};
-document.getElementById('ownForm').addEventListener('submit',e=>{e.preventDefault();const t=oi.value.trim();if(t){own.push(t);oi.value='';drawOwn()}});
-ol.addEventListener('click',e=>{const b=e.target.closest('button');if(b){own.splice(+b.dataset.k,1);drawOwn()}});
+/* Gemeinsame Daten: alle Geräte lesen und schreiben dieselbe Firebase-Datenbank.
+   Ist DB leer, bleibt alles nur auf diesem Gerät. */
+const DB='https://frag-nietzsche-default-rtdb.europe-west1.firebasedatabase.app';
+const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const mem={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const dev=mem.get('fn-geraet')||'g'+rid();mem.set('fn-geraet',dev);
+const hm=location.hash.match(/^#leitung=([\w-]+)$/);
+if(hm){mem.set('fn-leitung',hm[1]);history.replaceState(null,'',location.pathname+location.search)}
+const key=mem.get('fn-leitung'),host=!DB||!!key;
+let D={fragen:{},weg:{},runde:'r0',stimmen:{}},online=true;
+const $=id=>document.getElementById(id),ol=$('ownList'),oi=$('ownInput'),opts=$('opts');
+const VL=['Ja, ohne Gott fehlt das Fundament','Nein, Moral geht auch ohne Gott','Unentschieden'];
+async function send(method,path,body){
+  if(!DB)return;
+  const r=await fetch(DB+path+'.json',{method,body:JSON.stringify(body)});
+  if(!r.ok)throw new Error(r.status);
+}
+let pulling=false;
+async function pull(){
+  if(!DB||pulling)return;pulling=true;
+  try{
+    const r=await fetch(DB+'/klasse.json',{cache:'no-store'});if(!r.ok)throw new Error(r.status);
+    const d=await r.json()||{};
+    D={fragen:d.fragen||{},weg:d.weg||{},runde:d.runde||'r0',stimmen:d.stimmen||{}};online=true;
+  }catch(e){online=false}
+  pulling=false;draw();
+}
+let lastQ='',lastV='';
+function draw(){
+  const list=Object.entries(D.fragen).filter(([id])=>D.weg[id]!=='x').sort((a,b)=>a[1].z-b[1].z||(a[0]<b[0]?-1:1));
+  const h=list.map(([id,f])=>{const ok=D.weg[id]==='ok';return `<li class="${ok?'ok':''}"><span>${esc(String(f.t))}</span>${ok?'<em>beantwortet</em>':''}${host?`${ok?'':`<button type="button" data-k="${esc(id)}" data-s="ok">Beantwortet ✓</button>`}<button type="button" data-k="${esc(id)}" data-s="x">Entfernen</button>`:''}</li>`}).join('')||'<li class="none">Noch keine Fragen. Wer macht den Anfang?</li>';
+  if(h!==lastQ){lastQ=h;ol.innerHTML=h}
+  const st=D.stimmen[D.runde]||{},n=[0,0,0];Object.values(st).forEach(v=>{if(v in n)n[v]++});
+  const t=n[0]+n[1]+n[2],me=st[dev];
+  const v=VL.map((l,i)=>{const p=t?Math.round(n[i]/t*100):0;return `<div class="opt"><span class="lab">${l}</span><div class="bar"><i style="width:${p}%"></i><b>${n[i]} · ${p} %</b></div><div class="ctl"><button type="button" class="${me===i?'plus':''}" data-v="${i}" aria-pressed="${me===i}" aria-label="Abstimmen: ${l}">${me===i?'Gewählt ✓':'Wählen'}</button></div></div>`}).join('');
+  if(v!==lastV){const a=opts.contains(document.activeElement)&&document.activeElement.dataset.v;lastV=v;opts.innerHTML=v;if(a)opts.querySelector(`[data-v="${a}"]`).focus()}
+  $('vtotal').textContent=t+(t==1?' Stimme':' Stimmen');
+  $('vreset').hidden=!host;
+  $('vinfo').textContent=!DB?'Die Zahlen bleiben nur auf diesem Gerät.':online?'Live: Alle sehen dasselbe Ergebnis.':'Keine Verbindung. Neuer Versuch läuft …';
+}
+const msg=t=>{$('ownMsg').textContent=t};
+let busy=false;
+$('ownForm').addEventListener('submit',async e=>{
+  e.preventDefault();const t=oi.value.trim().slice(0,160);if(!t||busy)return;
+  busy=true;const id='f'+rid();
+  try{await send('PUT','/klasse/fragen/'+id,{t,z:{'.sv':'timestamp'}});D.fragen[id]={t,z:Date.now()};oi.value='';msg(DB?'Gesendet. Alle können deine Frage jetzt sehen.':'');draw()}
+  catch(err){msg('Das hat nicht geklappt. Bitte noch einmal versuchen.')}
+  setTimeout(()=>{busy=false},2000);
+});
+async function lead(id,path,val){const b={};b['beweis/'+id]=key;b['klasse/'+path]=val;await send('PATCH','/',b)}
+const fail=()=>{$('vinfo').textContent='Das hat nicht geklappt. Bitte noch einmal versuchen.';msg('Das hat nicht geklappt. Bitte noch einmal versuchen.')};
+ol.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,s=b.dataset.s;
+  try{await lead(k,'weg/'+k,s);D.weg[k]=s;draw()}catch(err){fail()}});
+opts.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.v,r=D.runde;
+  try{await send('PUT','/klasse/stimmen/'+r+'/'+dev,i);(D.stimmen[r]=D.stimmen[r]||{})[dev]=i;draw()}catch(err){fail()}});
+$('vreset').onclick=async()=>{if(!confirm('Alle Stimmen löschen und neu abstimmen?'))return;const r='r'+rid();
+  try{await lead(r,'runde',r);D.runde=r;draw()}catch(err){fail()}};
+draw();pull();
+setInterval(()=>{if(!document.hidden)pull()},2500);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)pull()});
 
-const V=[{l:'Ja, ohne Gott fehlt das Fundament',n:0},{l:'Nein, Moral geht auch ohne Gott',n:0},{l:'Unentschieden',n:0}];
-const opts=document.getElementById('opts');
-function drawV(){const t=V.reduce((s,v)=>s+v.n,0);opts.innerHTML=V.map((v,i)=>`<div class="opt"><span class="lab">${v.l}</span><div class="bar"><i style="width:${t?v.n/t*100:0}%"></i><b>${v.n} · ${t?Math.round(v.n/t*100):0} %</b></div><div class="ctl"><button type="button" data-v="${i}" data-d="-1" aria-label="Eine Stimme weniger für ${v.l}">−</button><button type="button" class="plus" data-v="${i}" data-d="1" aria-label="Eine Stimme mehr für ${v.l}">+</button></div></div>`).join('');document.getElementById('vtotal').textContent=t+(t==1?' Stimme':' Stimmen')}
-opts.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=V[+b.dataset.v];v.n=Math.max(0,v.n+ +b.dataset.d);drawV()});
-document.getElementById('vreset').onclick=()=>{V.forEach(v=>v.n=0);drawV()};
-drawV();
 
 const Z=[
 {q:"Aus welchem Elternhaus stammt Nietzsche?",o:["Aus einer Arztfamilie","Aus einem lutherischen Pfarrhaus","Aus einer jüdischen Kaufmannsfamilie","Aus einem katholischen Kloster"],r:1,e:"Sein Vater war lutherischer Pfarrer in Röcken. Nietzsche kannte das Christentum also von innen."},
