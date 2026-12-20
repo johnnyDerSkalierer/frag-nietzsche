@@ -37,8 +37,33 @@ nav .links a:hover{color:var(--snow)}
 .hero p.lead{font-size:20px;color:var(--mist);max-width:30em;margin:20px 0 28px}
 .cta{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:var(--fire);color:#1b0d07;border-radius:999px;font-weight:700;text-decoration:none}
 .hero svg{width:100%;height:auto;display:block}
-@keyframes glow{50%{opacity:.55}}
-.flame{animation:glow 3s ease-in-out infinite}
+.tz{animation:3.2s ease-in-out infinite}
+.mann{animation-name:hops}.schatten{animation-name:schatten;transform-origin:320px 444px}
+.rumpf{animation-name:rumpf;transform-origin:320px 330px}.kopf{animation-name:kopf;transform-origin:320px 206px}
+.bl{animation-name:bl;transform-origin:300px 318px}.kl{animation-name:kl;transform-origin:296px 382px}
+.br{animation-name:br;transform-origin:340px 318px}.kr{animation-name:kr;transform-origin:344px 382px}
+.al{animation-name:al;transform-origin:282px 230px}.el{animation-name:el;transform-origin:240px 262px}
+.ar{animation-name:ar;transform-origin:358px 230px}.er{animation-name:er;transform-origin:400px 262px}
+.bart{animation-name:bart;animation-duration:.8s;transform-origin:320px 168px}
+.braue{animation-name:braue}.auge{animation-name:auge;animation-duration:4.1s;transform-origin:320px 136px}
+.note{animation-name:note;animation-timing-function:linear;opacity:0}.n2{animation-delay:-.8s}.n3{animation-delay:-1.6s}.n4{animation-delay:-2.4s}
+@keyframes hops{0%,25%,50%,75%,100%{transform:none}12.5%{transform:translate(12px,-20px)}37.5%{transform:translate(-12px,-20px)}62.5%{transform:translate(16px,-26px)}87.5%{transform:translate(-16px,-26px)}}
+@keyframes schatten{0%,25%,50%,75%,100%{transform:none}12.5%,37.5%,62.5%,87.5%{transform:scale(.72)}}
+@keyframes rumpf{0%,25%,50%,75%,100%{transform:none}12.5%,62.5%{transform:rotate(5deg)}37.5%,87.5%{transform:rotate(-5deg)}}
+@keyframes kopf{0%,25%,50%,75%,100%{transform:none}12.5%,62.5%{transform:rotate(-9deg)}37.5%,87.5%{transform:rotate(9deg)}}
+@keyframes bl{0%,25%,50%,75%,100%{transform:none}12.5%,62.5%{transform:rotate(42deg)}37.5%,87.5%{transform:rotate(-4deg)}}
+@keyframes kl{0%,25%,50%,75%,100%{transform:none}12.5%{transform:rotate(-50deg)}62.5%{transform:rotate(14deg)}}
+@keyframes br{0%,25%,50%,75%,100%{transform:none}37.5%,87.5%{transform:rotate(-42deg)}12.5%,62.5%{transform:rotate(4deg)}}
+@keyframes kr{0%,25%,50%,75%,100%{transform:none}37.5%{transform:rotate(50deg)}87.5%{transform:rotate(-14deg)}}
+@keyframes al{0%,50%,100%{transform:none}12.5%,62.5%{transform:rotate(26deg)}37.5%,87.5%{transform:rotate(-16deg)}}
+@keyframes ar{0%,50%,100%{transform:none}12.5%,62.5%{transform:rotate(16deg)}37.5%,87.5%{transform:rotate(-26deg)}}
+@keyframes el{0%,50%,100%{transform:none}12.5%,62.5%{transform:rotate(22deg)}37.5%,87.5%{transform:rotate(-20deg)}}
+@keyframes er{0%,50%,100%{transform:none}12.5%,62.5%{transform:rotate(20deg)}37.5%,87.5%{transform:rotate(-22deg)}}
+@keyframes bart{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg) scaleX(1.05)}}
+@keyframes braue{0%,50%,70%,100%{transform:none}55%,65%{transform:translateY(-7px)}}
+@keyframes auge{0%,92%,100%{transform:none}96%{transform:scaleY(.1)}}
+@keyframes note{0%{opacity:0;transform:translateY(24px) rotate(-8deg)}25%,65%{opacity:.95}100%{opacity:0;transform:translateY(-56px) rotate(10deg)}}
+@media(prefers-reduced-motion:reduce){.tz{animation:none}.note{opacity:.9}}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero svg{order:-1;max-height:300px}}
 </style>
 <header class="hero" id="top"><div class="wrap">
@@ -47,29 +72,36 @@ nav .links a:hover{color:var(--snow)}
 <p class="lead">„Ich suche Gott!“ rief der tolle Mensch mit seiner Laterne. Heute stellt ihr die Fragen – und der Philosoph aus dem 19. Jahrhundert antwortet.</p>
 <a class="cta" href="#fragen">Zur ersten Frage</a>
 </div>
-<svg viewBox="0 0 640 480" role="img" aria-label="Nachtlandschaft: Berge über einem See bei Sils-Maria, im Vordergrund eine leuchtende Laterne">
-<defs>
-<radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb35c" stop-opacity=".75"/><stop offset=".45" stop-color="#ff6a3d" stop-opacity=".22"/><stop offset="1" stop-color="#ff6a3d" stop-opacity="0"/></radialGradient>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05171d"/><stop offset="1" stop-color="#0e3440"/></linearGradient>
-<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16505e"/><stop offset="1" stop-color="#082129"/></linearGradient>
-</defs>
-<rect width="640" height="480" fill="url(#sky)"/>
-<g fill="#eef3f1" opacity=".8"><circle cx="70" cy="60" r="1.6"/><circle cx="150" cy="110" r="1.2"/><circle cx="240" cy="40" r="1.8"/><circle cx="330" cy="90" r="1.1"/><circle cx="420" cy="30" r="1.5"/><circle cx="520" cy="70" r="1.3"/><circle cx="600" cy="120" r="1.6"/><circle cx="380" cy="150" r="1"/><circle cx="110" cy="170" r="1.1"/></g>
-<circle cx="520" cy="95" r="26" fill="#eef3f1" opacity=".9"/><circle cx="531" cy="88" r="24" fill="#071b22"/>
-<path d="M0 300 L90 190 L140 235 L230 120 L300 210 L350 170 L440 260 L520 180 L640 290 L640 320 L0 320Z" fill="#1d5361"/>
-<path d="M230 120 L262 166 L246 160 L232 178 L214 152Z M520 180 L548 214 L530 208 L516 222 L500 204Z M90 190 L112 216 L98 212 L84 224Z" fill="#eef3f1" opacity=".85"/>
-<path d="M0 320 L120 250 L200 290 L300 240 L400 300 L500 260 L640 320Z" fill="#123f4b"/>
-<rect y="320" width="640" height="160" fill="url(#water)"/>
-<g stroke="#a9c3c4" stroke-opacity=".25" stroke-width="2"><path d="M60 350h90M260 372h120M420 345h70M120 400h60M330 420h140"/></g>
-<path d="M0 470 Q160 430 330 452 T640 440 L640 480 L0 480Z" fill="#05171d"/>
-<circle class="flame" cx="470" cy="330" r="120" fill="url(#halo)"/>
-<g transform="translate(446 268)">
-<path d="M24 0 a12 12 0 0 1 0 24" fill="none" stroke="#c9d6d4" stroke-width="4"/>
-<rect x="6" y="22" width="36" height="8" rx="2" fill="#c9d6d4"/>
-<path d="M10 30 h28 l-4 62 h-20z" fill="#ffcf7a" stroke="#c9d6d4" stroke-width="4"/>
-<path class="flame" d="M24 48 c8 10 6 22 0 26 c-6 -4 -8 -16 0 -26z" fill="#ff6a3d"/>
-<rect x="4" y="92" width="40" height="8" rx="2" fill="#c9d6d4"/>
-</g>
+<svg viewBox="0 0 640 480" role="img" aria-label="Gezeichneter Nietzsche mit großem Schnurrbart, der ein kleines Tänzchen macht">
+<circle cx="320" cy="222" r="200" fill="#ff8a4c"/><circle cx="320" cy="222" r="160" fill="#ffa45f"/><circle cx="320" cy="222" r="116" fill="#ffbd7c"/>
+<ellipse cx="320" cy="444" rx="250" ry="26" fill="#16505e"/>
+<ellipse class="tz schatten" cx="320" cy="444" rx="92" ry="11" fill="#061a20" opacity=".6"/>
+<g fill="#eef3f1" font-family="Georgia,serif" font-size="46"><text class="tz note" x="92" y="250">♪</text><text class="tz note n2" x="520" y="220">♫</text><text class="tz note n3" x="66" y="390" font-size="36">♫</text><text class="tz note n4" x="548" y="370" font-size="38">♪</text></g>
+<g class="tz mann">
+<g class="tz bein bl"><path d="M300 318L296 382" stroke="#4b6a72" stroke-width="28" stroke-linecap="round"/><g class="tz knie kl"><path d="M296 382L294 424" stroke="#4b6a72" stroke-width="24" stroke-linecap="round"/><path d="M308 442H262q-4-15 14-18l8-6h22q4 10 2 24z" fill="#0a1d23"/></g></g>
+<g class="tz bein br"><path d="M340 318L344 382" stroke="#56777f" stroke-width="28" stroke-linecap="round"/><g class="tz knie kr"><path d="M344 382L346 424" stroke="#56777f" stroke-width="24" stroke-linecap="round"/><path d="M332 442h46q4-15-14-18l-8-6h-22q-4 10-2 24z" fill="#0a1d23"/></g></g>
+<g class="tz rumpf">
+<path d="M276 216q44-18 88 0l14 70 10 78q-34 10-46-4l-22-44-22 44q-12 14-46 4l10-78z" fill="#12313b"/>
+<path d="M300 212h40l8 60-28 46-28-46z" fill="#b8432a"/><path d="M304 210h32l-16 40z" fill="#f6f4ee"/>
+<g fill="#ffd9a0"><circle cx="320" cy="264" r="3.2"/><circle cx="320" cy="280" r="3.2"/><circle cx="320" cy="296" r="3.2"/></g>
+<path d="M300 210l-16 10 8 40 24 52-8-46zM340 210l16 10-8 40-24 52 8-46z" fill="#235361"/>
+<path d="M320 224l-22-11v24zM320 224l22-11v24z" fill="#0a1d23"/><rect x="314" y="217" width="12" height="14" rx="4" fill="#0a1d23"/>
+<g class="tz arm al"><path d="M282 230L240 262" stroke="#12313b" stroke-width="26" stroke-linecap="round"/><g class="tz ell el"><path d="M240 262L204 226" stroke="#12313b" stroke-width="23" stroke-linecap="round"/><path d="M206 228l-7-7" stroke="#f6f4ee" stroke-width="22"/><circle cx="190" cy="212" r="14" fill="#eec7a4"/><path d="M188 204l-5-20" stroke="#eec7a4" stroke-width="8" stroke-linecap="round"/></g></g>
+<g class="tz arm ar"><path d="M358 230L400 262" stroke="#12313b" stroke-width="26" stroke-linecap="round"/><g class="tz ell er"><path d="M400 262L436 226" stroke="#12313b" stroke-width="23" stroke-linecap="round"/><path d="M434 228l7-7" stroke="#f6f4ee" stroke-width="22"/><circle cx="450" cy="212" r="14" fill="#eec7a4"/><path d="M452 204l5-20" stroke="#eec7a4" stroke-width="8" stroke-linecap="round"/></g></g>
+<g class="tz kopf">
+<path d="M304 186h32v28q-16 12-32 0z" fill="#d9ab85"/>
+<path d="M256 128Q240 60 296 42q52-18 84 14 22 26 6 74l-8 30H264z" fill="#3b2a21"/>
+<ellipse cx="260" cy="142" rx="10" ry="15" fill="#e2b48f"/><ellipse cx="380" cy="142" rx="10" ry="15" fill="#e2b48f"/>
+<path d="M264 122q0-50 56-50t56 50v34q-4 48-56 50-52-2-56-50z" fill="#eec7a4"/>
+<path d="M264 124q2-46 34-58 40-14 70 8-40-4-62 10-30 12-32 40l-2 22h-8zM376 124q0-32-16-48l10 2q14 20 10 68h-6z" fill="#4a352a"/>
+<path d="M284 64q36-20 78 2M276 80q16-22 44-26" stroke="#6a4d3c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M296 92q24-6 48 0M300 102q20-5 40 0" stroke="#d9ab85" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g class="tz auge"><ellipse cx="297" cy="136" rx="10" ry="8" fill="#fff"/><ellipse cx="343" cy="136" rx="10" ry="8" fill="#fff"/><circle cx="299" cy="136" r="5" fill="#2a1c15"/><circle cx="345" cy="136" r="5" fill="#2a1c15"/><circle cx="301" cy="134" r="1.6" fill="#fff"/><circle cx="347" cy="134" r="1.6" fill="#fff"/></g>
+<g class="tz braue"><path d="M280 124q16-13 32-1M328 123q16-12 32 1" stroke="#3b2a21" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<path d="M316 132q-6 20-8 26 12 8 24 0-2-6-8-26z" fill="#dfb08a"/>
+<path d="M306 190q14 8 28 0" stroke="#a8654a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g class="tz bart"><path d="M320 156q-16-10-34 2-22 14-32 10 4 24 30 26 24 2 36-12 12 14 36 12 26-2 30-26-10 4-32-10-18-12-34-2z" fill="#3b2a21"/><path d="M314 164q-18 2-38 18M312 172q-12 8-24 14M326 164q18 2 38 18M328 172q12 8 24 14" stroke="#6a4d3c" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+</g></g></g>
 </svg>
 </div></header>
 
