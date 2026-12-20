@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frag Nietzsche</title>
+<meta name="claude:search" content="Interaktive Schul-Website für den Religionsunterricht zum Religionskritiker Friedrich Nietzsche. Die Klasse wählt Fragen, Nietzsche antwortet im Rollenspiel, eine christliche Gegenstimme antwortet darauf, dazu Handzeichen-Abstimmung und Quiz. Nachtblaue Alpenlandschaft von Sils-Maria mit Laterne, Frakturschrift-Logo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500..800;1,6..96,500&family=Source+Sans+3:wght@400;600;700&family=UnifrakturMaguntia&display=swap">
+<style>
+:root{color-scheme:dark;--lake:#0e3440;--deep:#082129;--snow:#eef3f1;--mist:#a9c3c4;--fire:#ff6a3d;--card:#134451;--line:#2a5966}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--lake);color:var(--snow);font:17px/1.6 'Source Sans 3',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;line-height:1.05;margin:0;font-weight:700}
+a{color:var(--fire)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--fire);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(8,33,41,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.logo{font-family:'UnifrakturMaguntia',serif;font-size:30px;color:var(--snow);text-decoration:none}
+nav .links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+nav .links a{color:var(--mist);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav .links a:hover{color:var(--snow)}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top">Nietzsche</a><div class="links"><a href="#fragen">Fragen</a><a href="#abstimmung">Abstimmung</a><a href="#quiz">Quiz</a><a href="#info">Infos</a></div></div></nav>
+
+<style>
+.hero{position:relative;background:var(--deep);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;min-height:min(78vh,640px);padding-top:40px;padding-bottom:40px}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.01em}
+.hero p.lead{font-size:20px;color:var(--mist);max-width:30em;margin:20px 0 28px}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:var(--fire);color:#1b0d07;border-radius:999px;font-weight:700;text-decoration:none}
+.hero small{display:block;margin-top:22px;color:var(--mist);font-size:14px;max-width:34em}
+.hero svg{width:100%;height:auto;display:block}
+@keyframes glow{50%{opacity:.55}}
+.flame{animation:glow 3s ease-in-out infinite}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero svg{order:-1;max-height:300px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+<div>
+<h1>Frag<br>Nietzsche.</h1>
+<p class="lead">„Ich suche Gott!“ rief der tolle Mensch mit seiner Laterne. Heute stellt ihr die Fragen – und der Philosoph aus dem 19. Jahrhundert antwortet.</p>
+<a class="cta" href="#fragen">Zur ersten Frage</a>
+<small>Rollenspiel aus dem Religionsunterricht, Q2. Nietzsches Antworten sind von uns frei formuliert. Echte Zitate stehen in Anführungszeichen mit Quellenangabe.</small>
+</div>
+<svg viewBox="0 0 640 480" role="img" aria-label="Nachtlandschaft: Berge über einem See bei Sils-Maria, im Vordergrund eine leuchtende Laterne">
+<defs>
+<radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb35c" stop-opacity=".75"/><stop offset=".45" stop-color="#ff6a3d" stop-opacity=".22"/><stop offset="1" stop-color="#ff6a3d" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05171d"/><stop offset="1" stop-color="#0e3440"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16505e"/><stop offset="1" stop-color="#082129"/></linearGradient>
+</defs>
+<rect width="640" height="480" fill="url(#sky)"/>
+<g fill="#eef3f1" opacity=".8"><circle cx="70" cy="60" r="1.6"/><circle cx="150" cy="110" r="1.2"/><circle cx="240" cy="40" r="1.8"/><circle cx="330" cy="90" r="1.1"/><circle cx="420" cy="30" r="1.5"/><circle cx="520" cy="70" r="1.3"/><circle cx="600" cy="120" r="1.6"/><circle cx="380" cy="150" r="1"/><circle cx="110" cy="170" r="1.1"/></g>
+<circle cx="520" cy="95" r="26" fill="#eef3f1" opacity=".9"/><circle cx="531" cy="88" r="24" fill="#071b22"/>
+<path d="M0 300 L90 190 L140 235 L230 120 L300 210 L350 170 L440 260 L520 180 L640 290 L640 320 L0 320Z" fill="#1d5361"/>
+<path d="M230 120 L262 166 L246 160 L232 178 L214 152Z M520 180 L548 214 L530 208 L516 222 L500 204Z M90 190 L112 216 L98 212 L84 224Z" fill="#eef3f1" opacity=".85"/>
+<path d="M0 320 L120 250 L200 290 L300 240 L400 300 L500 260 L640 320Z" fill="#123f4b"/>
+<rect y="320" width="640" height="160" fill="url(#water)"/>
+<g stroke="#a9c3c4" stroke-opacity=".25" stroke-width="2"><path d="M60 350h90M260 372h120M420 345h70M120 400h60M330 420h140"/></g>
+<path d="M0 470 Q160 430 330 452 T640 440 L640 480 L0 480Z" fill="#05171d"/>
+<circle class="flame" cx="470" cy="330" r="120" fill="url(#halo)"/>
+<g transform="translate(446 268)">
+<path d="M24 0 a12 12 0 0 1 0 24" fill="none" stroke="#c9d6d4" stroke-width="4"/>
+<rect x="6" y="22" width="36" height="8" rx="2" fill="#c9d6d4"/>
+<path d="M10 30 h28 l-4 62 h-20z" fill="#ffcf7a" stroke="#c9d6d4" stroke-width="4"/>
+<path class="flame" d="M24 48 c8 10 6 22 0 26 c-6 -4 -8 -16 0 -26z" fill="#ff6a3d"/>
+<rect x="4" y="92" width="40" height="8" rx="2" fill="#c9d6d4"/>
+</g>
+</svg>
+</div></header>
+
+<style>
+.sec{padding:72px 0}
+.sec h2{font-size:clamp(34px,4.6vw,50px)}
+.sec .intro{color:var(--mist);max-width:44em;margin:14px 0 32px}
+.chat{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:28px;align-items:start}
+.qs{display:flex;flex-direction:column;gap:10px}
+.q{text-align:left;background:transparent;color:var(--snow);border:1px solid var(--line);border-radius:14px;padding:12px 16px;min-height:48px;font-weight:600;transition:background .2s,border-color .2s}
+.q:hover{border-color:var(--mist)}
+.q[aria-pressed=true]{background:var(--fire);border-color:var(--fire);color:#1b0d07}
+.q.done:not([aria-pressed=true]){color:var(--mist)}
+.stage{background:var(--deep);border-radius:22px;padding:28px;min-height:440px;display:flex;flex-direction:column;gap:18px}
+.who{display:flex;align-items:center;gap:12px;font-weight:700}
+.who svg{width:44px;height:44px;flex:none}
+.bubble{border-radius:18px;padding:18px 22px;font-size:18px;line-height:1.6}
+.bubble.n{background:var(--card);border-top-left-radius:4px}
+.bubble.c{background:var(--snow);color:#102a31;border-top-left-radius:4px}
+.asked{font-family:'Bodoni Moda',serif;font-size:26px;line-height:1.2}
+.cite{margin-top:14px;padding-left:14px;border-left:3px solid var(--fire);font-style:italic}
+.cite span{display:block;font-style:normal;font-size:14px;color:var(--mist);margin-top:4px}
+.bubble.c .cite span{color:#3d5a60}
+.ghost{align-self:flex-start;background:transparent;border:2px solid var(--snow);color:var(--snow);border-radius:999px;min-height:46px;padding:0 20px;font-weight:700}
+.ghost:hover{background:var(--snow);color:#102a31}
+.basis{margin:12px 0 0;font-size:14px;color:var(--mist)}
+.bubble.c .basis{color:#3d5a60}
+.empty{color:var(--mist);margin:auto;text-align:center;max-width:24em}
+.own{margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
+.own form{display:flex;gap:10px;flex-wrap:wrap}
+.own input{flex:1 1 220px;min-height:48px;font:16px 'Source Sans 3',sans-serif;border-radius:12px;border:1px solid var(--line);background:var(--deep);color:var(--snow);padding:0 14px}
+.own button{min-height:48px;padding:0 20px;border:0;border-radius:12px;background:var(--snow);color:#102a31;font-weight:700}
+.own ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.own li{background:var(--card);border-radius:10px;padding:10px 14px;display:flex;gap:10px;align-items:center}
+.own li span{flex:1}
+.own li button{background:transparent;color:var(--mist);min-height:40px;padding:0 10px;font-size:14px}
+@media(max-width:820px){.chat{grid-template-columns:1fr}.qs{flex-direction:row;flex-wrap:wrap}.q{flex:1 1 220px}}
+</style>
+<section class="sec" id="fragen"><div class="wrap">
+<h2>Was wolltet ihr Nietzsche schon immer fragen?</h2>
+<p class="intro">Wählt eine Frage. Nietzsche antwortet, so wie er nach seinen Schriften wohl geantwortet hätte. Danach kommt eine christliche Gegenstimme zu Wort.</p>
+<div class="chat">
+<div class="qs" id="qs"></div>
+<div class="stage" id="stage" aria-live="polite"><p class="empty">Links eine Frage wählen.<br>Der Philosoph wartet schon.</p></div>
+</div>
+<div class="own">
+<h3 style="font-size:26px;margin-bottom:6px">Eigene Frage an den Nietzsche im Raum</h3>
+<p style="color:var(--mist);margin:0 0 14px">Fragen aus der Klasse hier notieren. Unser Nietzsche beantwortet sie live in seiner Rolle.</p>
+<form id="ownForm"><input id="ownInput" placeholder="z. B. Was gibt deinem Leben Sinn?" aria-label="Eigene Frage"><button type="submit">Notieren</button></form>
+<ul id="ownList"></ul>
+</div>
+</div></section>
+
+<style>
+.vote{background:var(--snow);color:#102a31}
+.vote .intro{color:#3d5a60}
+.vote h2{color:#0b2a33}
+.opts{display:flex;flex-direction:column;gap:16px}
+.opt{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) auto;gap:16px;align-items:center}
+.opt .lab{font-weight:700;font-size:19px}
+.bar{height:46px;background:#d9e3e1;border-radius:10px;overflow:hidden;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--lake);border-radius:10px;transition:width .4s}
+.bar b{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#fff;mix-blend-mode:difference;font-size:18px}
+.ctl{display:flex;gap:8px}
+.ctl button{width:46px;height:46px;border-radius:10px;border:2px solid #0b2a33;background:transparent;color:#0b2a33;font-size:22px;font-weight:700}
+.ctl button.plus{background:#0b2a33;color:var(--snow)}
+.vfoot{display:flex;gap:16px;align-items:center;margin-top:20px;flex-wrap:wrap;color:#3d5a60;font-size:15px}
+.vfoot button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #0b2a33;background:transparent;color:#0b2a33;font-weight:700}
+@media(max-width:640px){.opt{grid-template-columns:minmax(0,1fr) auto}.opt .bar{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="sec vote" id="abstimmung"><div class="wrap">
+<h2>Braucht Moral einen Gott?</h2>
+<p class="intro">Abstimmung per Handzeichen: Wir zählen die Hände und tragen sie hier ein. Danach begründen zwei, drei von euch ihre Meinung.</p>
+<div class="opts" id="opts"></div>
+<div class="vfoot"><span id="vtotal">0 Stimmen</span><button id="vreset" type="button">Zurücksetzen</button><span>Die Zahlen bleiben nur auf diesem Gerät.</span></div>
+</div></section>
+
+<style>
+.quiz{background:var(--deep)}
+.qcard{background:var(--card);border-radius:22px;padding:28px;max-width:820px}
+.qcard .num{color:var(--mist);font-size:15px;font-weight:600}
+.qcard h3{font-size:clamp(24px,3vw,32px);margin:10px 0 20px;line-height:1.2}
+.ans{display:flex;flex-direction:column;gap:10px}
+.ans button{text-align:left;min-height:52px;padding:12px 18px;border-radius:12px;border:1px solid var(--line);background:var(--deep);color:var(--snow);font-weight:600}
+.ans button:hover:not(:disabled){border-color:var(--mist)}
+.ans button.ok{background:#1f7a5a;border-color:#1f7a5a}
+.ans button.no{background:#8a2f1c;border-color:#8a2f1c}
+.ans button:disabled{cursor:default}
+.expl{margin-top:16px;color:var(--snow)}
+.next{margin-top:20px;min-height:48px;padding:0 24px;border:0;border-radius:999px;background:var(--fire);color:#1b0d07;font-weight:700}
+</style>
+<section class="sec quiz" id="quiz"><div class="wrap">
+<h2>Habt ihr aufgepasst?</h2>
+<p class="intro">Fünf Fragen zum Vortrag. Gemeinsam lösen: Die Klasse ruft die Antwort, wir klicken.</p>
+<div class="qcard" id="qcard"></div>
+</div></section>
+
+<style>
+footer{padding:56px 0 64px;color:var(--mist);font-size:15px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+footer h3{font-size:22px;color:var(--snow);margin-bottom:10px}
+footer ul{margin:0;padding-left:18px}
+.ki{border:2px solid var(--fire);border-radius:14px;padding:18px 20px;color:var(--snow)}
+</style>
+<footer id="info"><div class="wrap cols">
+<div><h3>Quellen</h3><ul>
+<li>Nietzsche: Digitale Kritische Gesamtausgabe (eKGWB), <a href="http://www.nietzschesource.org/">nietzschesource.org</a>: Die fröhliche Wissenschaft (1882), Aph. 125 und 270 · Zur Genealogie der Moral (1887), I § 10 · Der Antichrist (1888), §§ 5, 39 · Also sprach Zarathustra (1883–85), Vorrede</li>
+<li>Wicks, R.: „Friedrich Nietzsche“, <a href="https://plato.stanford.edu/entries/nietzsche/">Stanford Encyclopedia of Philosophy</a></li>
+<li>Klassik Stiftung Weimar: <a href="https://www.klassik-stiftung.de/nietzsche-archiv/">Nietzsche-Archiv</a></li>
+<li>Küng, H.: Existiert Gott? München 1978</li>
+<li>Die Bibel, Einheitsübersetzung 2016: Gen 1,27; Gen 1,31; Mk 15,34; Joh 10,10; 1 Kor 13</li>
+<li>Schulbuch, Kapitel „Gibt es Gott überhaupt? Religionskritik“, S. 64 ff.</li></ul></div>
+<div><h3>Rollenspiel</h3><p style="margin:0">Schulprojekt<br>Religion Q2</p></div>
+<div class="ki"><b>KI-Kennzeichnung:</b> Design, Programmierung und Textentwürfe dieser Website wurden mit KI (Claude, Anthropic) erstellt. Wir haben alle Inhalte mit den Quellen geprüft und überarbeitet.</div>
+</div></footer>
+
+<script>
+{
+const Q=[
+{q:"Was meinst du mit „Gott ist tot“?",a:"Ich habe keinen Gott umgebracht, ich habe nur ausgesprochen, was ihr alle längst tut. Ihr lebt, als gäbe es ihn nicht: Ihr vertraut der Wissenschaft, der Technik, dem Geld. Gott ist tot, weil wir ihn getötet haben. Und das Schlimmste ist: Ihr merkt noch gar nicht, was ihr damit verloren habt.",cite:"Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet!",src:"Die fröhliche Wissenschaft, Aph. 125",c:"Wenn viele Menschen nicht mehr glauben, sagt das etwas über unsere Gesellschaft, aber nichts darüber, ob Gott existiert. Christen glauben an einen Gott, der selbst den Tod kennt: Jesus stirbt am Kreuz – und Ostern zeigt, dass der Tod nicht das letzte Wort hat."},
+{q:"Glaubst du, dass es Gott gibt?",a:"Ich bin im Pfarrhaus aufgewachsen, ich kenne die Gebete auswendig. Aber schon als Student habe ich gemerkt: Ich kann es nicht mehr glauben, nur weil man es mir beigebracht hat. Ein Glaube, der nur aus Gewohnheit besteht, ist feige. Lieber stelle ich mich der Wahrheit, auch wenn sie kalt ist.",cite:"",src:"",c:"Auch Christen dürfen zweifeln – sogar Jesus ruft am Kreuz: „Mein Gott, warum hast du mich verlassen?“ (Mk 15,34). Ein Glaube, der Fragen aushält, ist kein feiger Glaube. Er ist eine bewusste Entscheidung zum Vertrauen."},
+{q:"Was hast du gegen Nächstenliebe?",a:"Schaut genau hin! Wer sagt „Selig sind die Sanftmütigen“? Oft diejenigen, die selbst nicht stark sein können. Aus heimlichem Groll gegen die Starken haben die Schwachen ihre Schwäche zur Tugend erklärt. Das nenne ich Sklavenmoral. Sie macht den Menschen klein, statt ihn wachsen zu lassen.",cite:"Das Christenthum hat die Partei alles Schwachen, Niedrigen, Missrathenen genommen.",src:"Der Antichrist, § 5",c:"Nächstenliebe ist kein Zeichen von Schwäche. Es braucht Mut, für andere einzustehen oder einem Feind zu vergeben. Dass jeder Mensch Würde hat, auch der schwächste, folgt aus der Gottebenbildlichkeit (Gen 1,27) und ist eine Wurzel unserer Menschenrechte."},
+{q:"Was ist ein Übermensch?",a:"Der Mensch ist ein Seil zwischen Tier und Übermensch. Wenn Gott tot ist, kann uns niemand mehr sagen, was gut ist. Also müssen wir selbst neue Werte schaffen! Der Übermensch ist der, der das schafft: Er bejaht das Leben ganz, ohne Jenseits, ohne Ausreden. Mit Rasse oder Herrschaft über andere hat das nichts zu tun.",cite:"Ich lehre euch den Übermenschen. Der Mensch ist Etwas, das überwunden werden soll.",src:"Also sprach Zarathustra, Vorrede 3",c:"Christen sehen den Menschen nicht als etwas, das überwunden werden muss, sondern als von Gott gewollt und geliebt – mit seinen Grenzen. Kritisch ist auch: Wer bestimmt, wer „höher“ steht? Die Nationalsozialisten haben die Idee später schrecklich missbraucht."},
+{q:"Wie fandest du eigentlich Jesus?",a:"Ihr werdet staunen: Jesus selbst achte ich. Er hat gelebt, was er gepredigt hat, ohne Kirche, ohne Dogmen. Mein Feind ist das, was danach kam. Paulus und die Priester haben aus seiner frohen Botschaft eine Lehre von Schuld, Sünde und Strafe gemacht, um Macht über die Menschen zu bekommen.",cite:"Es gab nur Einen Christen, und der starb am Kreuz.",src:"Der Antichrist, § 39",c:"Viele Theologen geben Nietzsche hier teilweise recht: Kirche hat Macht missbraucht und Angst gemacht. Paulus aber hat die Botschaft nicht erfunden, sondern weitergetragen. Für ihn steht die Liebe im Zentrum (1 Kor 13), nicht die Strafe."},
+{q:"Was ist so schlimm am Nihilismus?",a:"Nihilismus heißt: Nichts hat mehr einen Wert. Wenn Gott wegfällt, stürzt alles, was auf ihm gebaut war – Moral, Sinn, Ziel. Die Menschen werden gleichgültig, sie wollen nur noch bequem leben. Ich sehe diese Zeit kommen. Aber ich will sie nicht – ich will, dass wir sie überwinden.",cite:"",src:"",c:"Hier sind sich Nietzsche und das Christentum näher, als man denkt: Beide wollen nicht, dass das Leben sinnlos wird. Hans Küng sagt: Gegen den Nihilismus hilft ein Grundvertrauen in die Wirklichkeit – und der Glaube an Gott kann dieses Vertrauen begründen."},
+{q:"Warum hältst du das Christentum für lebensfeindlich?",a:"Weil es das wahre Leben ins Jenseits verlegt! Hier auf der Erde sollt ihr leiden, verzichten, euren Körper und eure Lust verachten – und erst nach dem Tod wird alles gut. Ich sage: Bleibt der Erde treu! Liebt dieses eine Leben, als würdet ihr es unendlich oft wiederleben.",cite:"Ich beschwöre euch, meine Brüder, bleibt der Erde treu.",src:"Also sprach Zarathustra, Vorrede 3",c:"Die Bibel beginnt mit einem Ja zur Welt: Gott sieht die Schöpfung an, „und siehe, es war sehr gut“ (Gen 1,31). Jesus heilt Kranke, feiert Feste und verspricht „Leben in Fülle“ (Joh 10,10) – schon hier, nicht erst im Jenseits."},
+{q:"Waren die Nazis deine Fans?",a:"Diese Frage macht mich zornig. Ich habe die Antisemiten verachtet und die deutsche Großmannssucht verspottet. Meine Schwester Elisabeth hat nach meinem Zusammenbruch meine Notizen umgeordnet, verfälscht und mich zum Propheten ihrer Ideen gemacht. Lest mich selbst, nicht das, was andere aus mir gemacht haben!",cite:"",src:"",c:"Diese Antwort ist historisch gut belegt: Die Nationalsozialisten haben Nietzsche vereinnahmt. Trotzdem bleibt die Frage, warum sich seine Begriffe wie „Wille zur Macht“ oder „Herrenmoral“ so leicht missbrauchen ließen. Worte haben Folgen."},
+{q:"Was würdest du uns heute sagen?",a:"Ihr habt mehr Freiheit als je ein Mensch vor euch – und was macht ihr damit? Ihr scrollt. Ihr lasst euch von anderen sagen, was ihr denken und wie ihr aussehen sollt. Werdet, wer ihr seid! Fragt bei jeder Regel: Wem nützt sie? Und lebt so, dass ihr euer Leben noch einmal genau so leben wolltet.",cite:"Du sollst der werden, der du bist.",src:"Die fröhliche Wissenschaft, Aph. 270",c:"Auch Christen sagen: Du sollst nicht einfach mitlaufen. Aber wir glauben, dass wir nicht allein werden müssen, wer wir sind. Wir sind schon angenommen, bevor wir etwas leisten – das nimmt den Druck, sich ständig selbst erschaffen zu müssen."}
+];
+const BASIS=["Die fröhliche Wissenschaft, Aph. 125","Lebenslauf nach Wicks, Stanford Encyclopedia of Philosophy","Zur Genealogie der Moral I § 10; Der Antichrist § 5; zitierte Bibelstelle: Mt 5,5","Also sprach Zarathustra, Vorrede 3–4","Der Antichrist §§ 39–42","Die fröhliche Wissenschaft, Aph. 125; Nachlass zum Nihilismus","Also sprach Zarathustra, Vorrede 3; Die fröhliche Wissenschaft, Aph. 341","Klassik Stiftung Weimar: Nietzsche-Archiv; Wicks, Stanford Encyclopedia of Philosophy","Die fröhliche Wissenschaft, Aph. 270 und 341"];
+const CBASIS=["Bibel: Ostererzählungen, z. B. Mk 16","Bibel: Mk 15,34","Bibel: Gen 1,27","Bibel: Gen 1,27","Bibel: 1 Kor 13","Küng, H.: Existiert Gott? (1978)","Bibel: Gen 1,31; Joh 10,10","Klassik Stiftung Weimar: Nietzsche-Archiv","Christliche Rechtfertigungslehre, z. B. Röm 3,28"];
+const owl='<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#ff6a3d"/><path d="M8 27c4-6 9-6 14-3 5-3 10-3 14 3-5 1-9 0-14-2-5 2-9 3-14 2z" fill="#1b0d07"/><circle cx="16" cy="17" r="2.2" fill="#1b0d07"/><circle cx="28" cy="17" r="2.2" fill="#1b0d07"/></svg>';
+const cross='<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#eef3f1"/><path d="M19 9h6v9h9v6h-9v11h-6V24h-9v-6h9z" fill="#0e3440"/></svg>';
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const qs=document.getElementById('qs'),stage=document.getElementById('stage');
+const done=new Set();let timer;
+qs.innerHTML=Q.map((x,i)=>`<button class="q" type="button" data-i="${i}" aria-pressed="false">${x.q}</button>`).join('');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function type(el,text,cb){clearInterval(timer);if(reduce){el.textContent=text;cb&&cb();return}let n=0;el.textContent='';timer=setInterval(()=>{n+=2;el.textContent=text.slice(0,n);if(n>=text.length){clearInterval(timer);cb&&cb()}},18)}
+function show(i){
+  const x=Q[i];done.add(i);
+  qs.querySelectorAll('.q').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.i==i);b.classList.toggle('done',done.has(+b.dataset.i))});
+  stage.innerHTML=`<p class="asked">${x.q}</p><div class="who">${owl}Friedrich Nietzsche</div><div class="bubble n"><span id="ta"></span><div id="cit"></div></div><div id="cbox"></div>`;
+  type(document.getElementById('ta'),x.a,()=>{
+    document.getElementById('cit').innerHTML=(x.cite?`<p class="cite">„${x.cite}“<span>Echtes Zitat: ${x.src} (nietzschesource.org)</span></p>`:'')+`<p class="basis">Grundlage der Antwort: ${BASIS[i]}</p>`;
+    const b=document.createElement('button');b.className='ghost';b.type='button';b.textContent='Christliche Gegenstimme hören';
+    b.onclick=()=>{document.getElementById('cbox').innerHTML=`<div class="who" style="margin-bottom:12px">${cross}Christliche Gegenstimme</div><div class="bubble c">${x.c}<p class="basis">Quelle: ${CBASIS[i]}</p></div>`};
+    document.getElementById('cbox').appendChild(b);
+  });
+}
+qs.addEventListener('click',e=>{const b=e.target.closest('.q');if(b)show(+b.dataset.i)});
+
+const own=[],ol=document.getElementById('ownList'),oi=document.getElementById('ownInput');
+const drawOwn=()=>{ol.innerHTML=own.map((t,i)=>`<li><span>${esc(t)}</span><button type="button" data-k="${i}">Beantwortet ✓</button></li>`).join('')};
+document.getElementById('ownForm').addEventListener('submit',e=>{e.preventDefault();const t=oi.value.trim();if(t){own.push(t);oi.value='';drawOwn()}});
+ol.addEventListener('click',e=>{const b=e.target.closest('button');if(b){own.splice(+b.dataset.k,1);drawOwn()}});
+
+const V=[{l:'Ja, ohne Gott fehlt das Fundament',n:0},{l:'Nein, Moral geht auch ohne Gott',n:0},{l:'Unentschieden',n:0}];
+const opts=document.getElementById('opts');
+function drawV(){const t=V.reduce((s,v)=>s+v.n,0);opts.innerHTML=V.map((v,i)=>`<div class="opt"><span class="lab">${v.l}</span><div class="bar"><i style="width:${t?v.n/t*100:0}%"></i><b>${v.n} · ${t?Math.round(v.n/t*100):0} %</b></div><div class="ctl"><button type="button" data-v="${i}" data-d="-1" aria-label="Eine Stimme weniger für ${v.l}">−</button><button type="button" class="plus" data-v="${i}" data-d="1" aria-label="Eine Stimme mehr für ${v.l}">+</button></div></div>`).join('');document.getElementById('vtotal').textContent=t+(t==1?' Stimme':' Stimmen')}
+opts.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=V[+b.dataset.v];v.n=Math.max(0,v.n+ +b.dataset.d);drawV()});
+document.getElementById('vreset').onclick=()=>{V.forEach(v=>v.n=0);drawV()};
+drawV();
+
+const Z=[
+{q:"Aus welchem Elternhaus stammt Nietzsche?",o:["Aus einer Arztfamilie","Aus einem lutherischen Pfarrhaus","Aus einer jüdischen Kaufmannsfamilie","Aus einem katholischen Kloster"],r:1,e:"Sein Vater war lutherischer Pfarrer in Röcken. Nietzsche kannte das Christentum also von innen."},
+{q:"Was meint Nietzsche mit „Gott ist tot“?",o:["Er hat bewiesen, dass es Gott nie gab","Der Glaube trägt die Kultur nicht mehr","Die Kirche hat Gott abgeschafft","Gott ist im Krieg gestorben"],r:1,e:"Es ist eine Zeitdiagnose: Die Menschen leben, als gäbe es Gott nicht mehr – mit der Folge des Nihilismus."},
+{q:"Woraus entsteht laut Nietzsche die „Sklavenmoral“?",o:["Aus dem Ressentiment der Schwachen","Aus den Zehn Geboten","Aus der Philosophie der Griechen","Aus dem Willen der Könige"],r:0,e:"Aus heimlichem Groll erklären die Unterlegenen ihre Schwäche zur Tugend und die Starken zu „Bösen“."},
+{q:"Wen respektiert Nietzsche im Antichrist ausdrücklich?",o:["Paulus","Martin Luther","Jesus selbst","Den Papst"],r:2,e:"„Es gab nur Einen Christen, und der starb am Kreuz.“ Seine Kritik zielt auf die Kirche nach Jesus."},
+{q:"Welche Bibelstelle passt als Antwort auf den Vorwurf der Lebensfeindlichkeit?",o:["„Auge um Auge, Zahn um Zahn“","„Ich bin gekommen, damit sie das Leben in Fülle haben“","„Der Lohn der Sünde ist der Tod“","„Mein Reich ist nicht von dieser Welt“"],r:1,e:"Joh 10,10: Jesus verspricht Leben in Fülle – schon im Hier und Jetzt."}
+];
+let zi=0,score=0;const card=document.getElementById('qcard');
+function drawZ(){
+  if(zi>=Z.length){card.innerHTML=`<p class="num">Ergebnis</p><h3>${score} von ${Z.length} richtig</h3><p class="expl">${score==Z.length?'Stark! Nietzsche wäre beeindruckt.':'Gut gemacht – die Details stehen auf dem Handout.'}</p><button class="next" id="again" type="button">Noch einmal</button>`;document.getElementById('again').onclick=()=>{zi=0;score=0;drawZ()};return}
+  const z=Z[zi];
+  card.innerHTML=`<p class="num">Frage ${zi+1} von ${Z.length}</p><h3>${z.q}</h3><div class="ans">${z.o.map((o,i)=>`<button type="button" data-a="${i}">${o}</button>`).join('')}</div><div id="zf"></div>`;
+  card.querySelector('.ans').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const a=+b.dataset.a;
+    card.querySelectorAll('.ans button').forEach((x,i)=>{x.disabled=true;if(i==z.r){x.classList.add('ok');x.textContent+=' – richtig'}else if(i==a){x.classList.add('no');x.textContent+=' – falsch'}});
+    if(a==z.r)score++;
+    document.getElementById('zf').innerHTML=`<p class="expl">${z.e}</p><button class="next" id="nx" type="button">${zi<Z.length-1?'Nächste Frage':'Ergebnis zeigen'}</button>`;
+    document.getElementById('nx').onclick=()=>{zi++;drawZ()};
+  });
+}
+drawZ();
+}
+</script>
+</body>
+</html>
